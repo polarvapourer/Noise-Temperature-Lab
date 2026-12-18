@@ -45,7 +45,7 @@ python -m pytest -q
 
 ## Windows .exe
 
-A prebuilt `Noise_Lab.exe` is on the Releases page. It is not code-signed, so Windows SmartScreen may warn you. Compare its SHA256 with the one in the release notes before running it. The first launch can take a minute while it unpacks.
+A prebuilt `Noise_Lab.exe` is available to [download from the latest release](https://github.com/polarvapourer/Noise-Temperature-Lab/releases/latest). See the [latest release notes](https://github.com/polarvapourer/Noise-Temperature-Lab/releases/latest) for its SHA256. It is not code-signed, so Windows SmartScreen may warn you. Compare its SHA256 with the one in the release notes before running it. The first launch can take a minute while it unpacks.
 
 To build it yourself, with `assets/noise_lab.ico` in place:
 
@@ -62,4 +62,4 @@ Gupta, A., Lu, A., Lin, J.M., Ellis, M., Choshen, L., Anumanchipalli, G. and Li,
 
 ## License
 
-MIT. See the LICENSE file.
+MIT. See the [LICENSE file](https://github.com/polarvapourer/Noise-Temperature-Lab/blob/main/LICENSE).
